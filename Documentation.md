@@ -1,8 +1,6 @@
-# Documentation sur le projet
-
 - 42Docs sur Cub3D, explications et tutoriel en utilisant vecteurs et algo DDA : https://harm-smits.github.io/42docs/projects/cub3d.html
 
-## Mots clés / concepts à creuser
+# Mots clés / concepts à creuser
 
 - Raycasting
 - Vecteurs et matrice de rotation
@@ -11,5 +9,5 @@
 - camera plane,  direction vector,  Field Of Vision
 
 
-### Rappels sur les vecteurs
+## Rappels sur les vecteurs
 - Norme, composantes, calculs de coordonnées et scalaires : https://www.youtube.com/watch?v=WPveBnbRlaA&list=PLb5073YdR5_1NYNHrJnC5RoHmxewgL_Ex&index=2
