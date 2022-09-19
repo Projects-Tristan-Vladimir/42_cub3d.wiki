@@ -19,7 +19,7 @@ You must create a “realistic” 3D graphical representation of the inside of a
 - Your program must be able to set the floor and ceiling colors to two different ones.
 - The program displays the image in a window
 
-## Keys and click
+## Keyboard and mouse
 - The left and right arrow keys of the keyboard must allow you to look left and right in the maze.
 - The W, A, S, and D keys must allow you to move the point of view through the maze.
 - Pressing ESC must close the window and quit the program cleanly.
