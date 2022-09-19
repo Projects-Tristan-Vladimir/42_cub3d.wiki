@@ -12,4 +12,4 @@
 
 
 ### Rappels sur les vecteurs
-- Norme, composantes, calculs et scalaires : https://www.youtube.com/watch?v=WPveBnbRlaA&list=PLb5073YdR5_1NYNHrJnC5RoHmxewgL_Ex&index=2
+- Norme, composantes, calculs de coordonnées et scalaires : https://www.youtube.com/watch?v=WPveBnbRlaA&list=PLb5073YdR5_1NYNHrJnC5RoHmxewgL_Ex&index=2
