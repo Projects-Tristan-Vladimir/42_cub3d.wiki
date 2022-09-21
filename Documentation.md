@@ -11,3 +11,4 @@
 
 ## Rappels sur les vecteurs
 - Norme, composantes, calculs de coordonnées et scalaires : https://www.youtube.com/watch?v=WPveBnbRlaA&list=PLb5073YdR5_1NYNHrJnC5RoHmxewgL_Ex&index=2
+- additions, soustractions et produits scalaires de vecteurs : https://www.youtube.com/watch?v=jjrhzhbHOIQ&list=PLb5073YdR5_1NYNHrJnC5RoHmxewgL_Ex&index=2
