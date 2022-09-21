@@ -6,6 +6,8 @@ Créer une liste exhaustive des erreurs possibles par section du programme et le
 
 Donner des exemples de cartes valides et invalides. Créer ensuite ces exemples dans un dossier maps, avec des maps valides et des maps invalides
 
+Voir si ce repo peut nous aider à tester plein de maps : https://github.com/humblEgo/cub3D_map_tester
+
 ## Validité des arguments
 
 Le cas ci-dessous est une erreur car il y a 2x un paramètre
