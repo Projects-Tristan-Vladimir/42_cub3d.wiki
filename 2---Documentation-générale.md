@@ -1,4 +1,4 @@
-42Docs sur Cub3D : explications et tutoriel en utilisant vecteurs et algo DDA : https://harm-smits.github.io/42docs/projects/cub3d.html
+Explications et tutoriel d'un étudiant pour cub3D en utilisant vecteurs et algo DDA : https://harm-smits.github.io/42docs/projects/cub3d.html
 
 # Mots clés / concepts à creuser
 
