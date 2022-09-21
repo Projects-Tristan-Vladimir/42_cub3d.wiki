@@ -4,6 +4,8 @@ Créer une liste exhaustive des erreurs possibles par section du programme et le
 
 ## Validité de la carte
 
+Donner des exemples de cartes valides et invalides. Créer ensuite ces exemples dans un dossier maps, avec des maps valides et des maps invalides
+
 ## Validité des arguments
 
 Le cas ci-dessous est une erreur car il y a 2x un paramètre
