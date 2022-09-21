@@ -1,5 +1,7 @@
 ## Prise en main miniLibx (MLX)
 
+**ATTENTION** : il y a une mlx version mac et une version linux, et pour compiler c'est trop chiant au début bien faire attention aux flags dans le Makefile
+
 ### mans de la librairie
 plusieurs man sont disponibles pour la minilibx dans la librairie à télécharger
 
