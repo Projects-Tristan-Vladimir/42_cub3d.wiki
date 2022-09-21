@@ -1,4 +1,4 @@
-## Prise en main miniLibx
+## Prise en main miniLibx (MLX)
 
 ### mans de la librairie
 plusieurs man sont disponibles pour la minilibx dans la librairie à télécharger
