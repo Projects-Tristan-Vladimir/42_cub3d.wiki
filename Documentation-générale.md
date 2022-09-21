@@ -1,4 +1,5 @@
 - 42Docs sur Cub3D, explications et tutoriel en utilisant vecteurs et algo DDA : https://harm-smits.github.io/42docs/projects/cub3d.html
+- notions mathématiques dans cub3D
 
 # Mots clés / concepts à creuser
 
@@ -17,3 +18,7 @@
 ### Formules utiles vecteurs
 [vecteurs.pdf](https://github.com/Projects-Tristan-Vladimir/42_cub3d/files/9616720/vecteurs.pdf)
 
+
+## Rappels sur la trigonométrie
+- trigo fundamentals : https://www.youtube.com/watch?v=yBw67Fb31Cs
+- matrices de rotation : https://www.youtube.com/watch?v=OYuoPTRVzxY
